@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contacto · Gabs Web Developer</title>
+  <meta name="description" content="Escríbele a Gabs Web Developer por WhatsApp, Instagram o con el formulario.">
+  <link rel="icon" href="img/logo.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <header class="barra">
+    <a class="marca" href="index.html">
+      <img src="img/logo.png" alt="Logo de Gabs Web Developer">
+      <span>Gabs<small>Web Developer</small></span>
+    </a>
+    <nav class="menu" aria-label="Secciones">
+      <a href="index.html">Inicio</a>
+      <a href="servicios.html">Servicios</a>
+      <a href="como-trabajo.html">Cómo trabajo</a>
+      <a href="contacto.html" aria-current="page">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="seccion contacto">
+      <div>
+        <span class="etiqueta">&lt;contacto /&gt;</span>
+        <h1 style="font-size:clamp(2.2rem,6vw,3.4rem);font-weight:700">Hablemos</h1>
+        <p class="subtitulo">Cuéntame qué necesitas. Respondo por el medio que prefieras.</p>
+        <ul class="canales">
+          <li><strong>WhatsApp</strong><a href="https://wa.me/529661241427?text=Hola%20Gabs%2C%20quiero%20una%20p%C3%A1gina%20web" target="_blank" rel="noopener">966 124 1427</a></li>
+          <li><strong>Instagram</strong><a href="https://www.instagram.com/gabs.web.developer/" target="_blank" rel="noopener">@gabs.web.developer</a></li>
+        </ul>
+      </div>
+
+      <form class="formulario" id="form-contacto" novalidate>
+        <label for="nombre">Tu nombre</label>
+        <input id="nombre" name="nombre" type="text" maxlength="60" required autocomplete="given-name" placeholder="Cómo te llamas">
+
+        <label for="contacto">WhatsApp o correo</label>
+        <input id="contacto" name="contacto" type="text" maxlength="80" required placeholder="Para poder responderte">
+
+        <label for="tipo">¿Qué necesitas?</label>
+        <select id="tipo" name="tipo">
+          <option value="Página para negocio">Página para mi negocio</option>
+          <option value="Página personal">Página personal</option>
+          <option value="Otra cosa">Otra cosa</option>
+        </select>
+
+        <label for="mensaje">Tu mensaje</label>
+        <textarea id="mensaje" name="mensaje" maxlength="500" required placeholder="Cuéntame brevemente qué tienes en mente"></textarea>
+
+        <button class="boton" type="submit">Enviar mensaje</button>
+        <p class="estado" id="estado" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <p>© 2026 Gabs Web Developer</p>
+    <p class="codigo">&lt;crea · diseña · desarrolla /&gt;</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
